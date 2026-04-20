@@ -1,17 +1,26 @@
+# 学生管理系统 | 基于 Python + MySQL 实现增删改查（CRUD）
+# 依赖安装：pip install pymysql
+
 import pymysql
 
 
 # 1. 连接数据库（需要配置MySQL连接信息）
 def get_conn():
-    conn = pymysql.connect(
-        host="localhost",  # MySQL服务器地址
-        user="root",  # MySQL用户名（改成你自己的）
-        password="123456",  # MySQL密码（改成你自己的）
-        database="student_system",  # 数据库名（需要提前创建）
-        charset="utf8mb4"  # 字符编码
-    )
-    cursor = conn.cursor()
-    return conn, cursor
+    try:
+        conn = pymysql.connect(
+            host="localhost",
+            user="MySQL用户名（改成你自己的）",
+            password="MySQL密码（改成你自己的）",
+            database="数据库名（需要提前创建）",
+            charset="utf8mb4"
+        )
+        cursor = conn.cursor()
+        return conn, cursor
+    except Exception as e:
+        print(f"❌ 数据库连接失败：{e}")
+        print("👉 请检查：MySQL服务是否启动、账号密码是否正确、数据库是否存在")
+        exit(1)
+
 
 
 # 2. 创建表（第一次运行用）
