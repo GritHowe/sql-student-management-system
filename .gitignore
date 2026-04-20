@@ -1,0 +1,18 @@
+# IDE 配置文件（PyCharm/IDEA 自动生成的，过滤掉）
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Python 缓存文件（运行代码后自动生成的垃圾文件）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 系统临时文件（Windows/Mac 自动生成的）
+.DS_Store
+Thumbs.db
+
+# 你的临时文件夹（之前看到的 untitled2，过滤掉）
+untitled2/
